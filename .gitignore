@@ -1,0 +1,6 @@
+__pycache__/
+venv/
+sign-language-detection/venv/
+.vscode/
+*.pyc
+*.h5
